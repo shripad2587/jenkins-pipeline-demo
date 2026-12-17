@@ -26,7 +26,7 @@ pipeline {
 
         stage('Test') {
             steps {
-                eco 'Test Stage Started'
+                echo 'Test Stage Started'
                 sh '''
                 echo "Testing Application"
                 sleep 10
@@ -40,6 +40,16 @@ pipeline {
                 sh '''
                 echo "Deploying Application"
                 sleep 10
+                '''
+            }
+        }
+
+        stage('DeployNew') {
+            steps {
+                echo 'Deploy NewStage Started'
+                sh '''
+                echo "Deploying Application1"
+                sleep 40
                 '''
             }
         }
