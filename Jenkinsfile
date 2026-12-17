@@ -49,7 +49,7 @@ pipeline {
                 echo 'Deploy NewStage Started'
                 sh '''
                 echo "Deploying Application1"
-                sleep 40
+                sleep 10
                 '''
             }
         }
