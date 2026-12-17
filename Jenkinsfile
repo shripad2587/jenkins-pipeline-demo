@@ -26,7 +26,7 @@ pipeline {
 
         stage('Test') {
             steps {
-                echo 'Test Stage Started'
+                eco 'Test Stage Started'
                 sh '''
                 echo "Testing Application"
                 sleep 10
