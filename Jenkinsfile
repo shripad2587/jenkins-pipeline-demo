@@ -53,6 +53,17 @@ pipeline {
                 '''
             }
         }
+        
+                stage('Harshvardhan Stage') {
+            steps {
+                echo 'Harshvardhan Stage Started'
+                sh '''
+                echo "Deploying Harshvardhan Application"
+                sleep 10
+                '''
+            }
+        }
+
     }
 
     post {
